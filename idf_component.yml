@@ -13,6 +13,7 @@ targets:
   - esp32c6
   - esp32p4
   - esp32c5
+  - esp32c61
 examples:
   - path: product-mini/platforms/esp-idf
 files:
